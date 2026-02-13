@@ -1,0 +1,138 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f9f9f9;
+  }
+  
+  .top-bar {
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    background: white;
+    border-bottom: 1px solid #ddd;
+  }
+  
+  .logo {
+    font-weight: bold;
+    font-size: 24px;
+    color: orange;
+    margin-right: 20px;
+  }
+  
+  .search-bar {
+    flex: 1;
+    padding: 8px;
+    margin-right: 5px;
+  }
+  
+  .search-button {
+    padding: 8px 16px;
+    background: orange;
+    border: none;
+    color: white;
+    cursor: pointer;
+  }
+  
+  .nav-icons span {
+    margin: 0 10px;
+    cursor: pointer;
+  }
+  
+  .sidebar {
+    width: 200px;
+    float: left;
+    background: white;
+    padding: 15px;
+    border-right: 1px solid #ddd;
+  }
+  
+  .sidebar ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .sidebar li {
+    padding: 8px 0;
+    border-bottom: 1px solid #eee;
+  }
+  
+  .main-content {
+    margin-left: 200px;
+    padding: 20px;
+    display: flex;
+    flex-wrap: wrap;
+  }
+  
+  .promo-banner {
+    flex: 3;
+    background: #6938ef;
+    color: white;
+    padding: 20px;
+    margin-right: 10px;
+    border-radius: 10px;
+  }
+  
+  .right-banner {
+    flex: 1;
+    background: #ff9900;
+    padding: 15px;
+    color: white;
+    border-radius: 10px;
+  }
+  
+  .right-banner button {
+    display: block;
+    width: 100%;
+    margin: 5px 0;
+    padding: 10px;
+    border: none;
+    background: white;
+    color: orange;
+    font-weight: bold;
+    cursor: pointer;
+  }
+  
+  .force-button {
+    background: white;
+    color: #ff9900;
+  }
+  
+  .bottom-tiles {
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    margin-top: 20px;
+  }
+  
+  .tile {
+    flex: 1;
+    min-width: 150px;
+    background: white;
+    margin: 5px;
+    padding: 20px;
+    text-align: center;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+  }
+  
+
+  .auth-popup {
+  display: none;
+  position: fixed;
+  top: 50;
+  left: 50;
+  transform: translate(-50%, -50%);
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+  padding: 30px 25px;
+  width: 90%;
+  max-width: 400px;
+  z-index: 9999;
+  font-family: 'Segoe UI', sans-serif;
+  text-align: center;
+}
+li{
+  cursor: pointer;
+}

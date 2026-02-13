@@ -1,0 +1,39 @@
+body{
+    display:flex;
+    text-align:center;
+    justify-content: center;
+    background-color: rosybrown;
+}
+.container{
+    background-color: white;
+    width: 650px;
+    margin: 70px;
+    border-radius: 30px;
+    
+}
+img{
+    position: relative;
+    right: 10px;
+    margin: 40px;
+    border-radius: 10px;
+}
+h1{
+    position: relative;
+    right:140px;
+    bottom: 40px;
+}
+p{
+    position: relative;
+    left: 10px;
+    bottom: 40px;
+    
+
+}
+.box{
+    width: 590px;
+    position:relative;
+    left: 30px;
+    background-color: rosybrown;
+    backdrop-filter: blur(10px);
+
+}

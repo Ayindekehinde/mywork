@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="shoe.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- Firebase Core -->
+<script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-app.js"></script>
+
+<!-- Firestore -->
+<script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-firestore.js"></script>
+
+<!-- Firebase Auth (v8) -->
+<script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-auth.js"></script>
+    </head>
+    <body>
+  <div class="banner-container">
+  <img src="https://plus.unsplash.com/premium_photo-1670863088251-500151f2117b?q=80&w=1632&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" class="banner-img" id="img1">
+  <img src="https://images.unsplash.com/photo-1725797951116-98dc0cce8ac8?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8c2hvcCUyMG5vd3xlbnwwfHwwfHx8MA%3D%3D" class="banner-img" id="img2">
+  <img src="https://plus.unsplash.com/premium_photo-1672883551961-dd625e47990a?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8c2hvcCUyMG5vd3xlbnwwfHwwfHx8MA%3D%3D"  class="banner-img" id="img3">
+</div>
+    
+        <header class="top-bar">
+            <div class="top-bar-inner"> 
+            <div class="logo">KENEWIZZY</div>
+            <input type="text" placeholder="Search products, brands and categories" class="search-bar"/>
+            <button class="search-button">Search</button>
+            <nav class="navbar">
+ 
+  <div class="nav-right">
+    <a href="#" class="nav-item">Help</a>
+    <a href="#" id="accountLink" class="nav-item" onclick="toggleAuthPopup()">Account</a><span id="greeting" class="nav-item" style="display:none ;"></span>
+    <a href="cart.html" id="cart-icon" class="nav-item cart-container">
+      Cart 🛒 <span id="cart-count" class="cart-count" style="display: none;">0</span>
+    </a>
+    </nav>
+    </div>
+          </header>
+        
+         
+          <div class="product-section">
+            <div class="product-wrapper">
+
+                <div class="section-header">
+                <h2> BEST PRODUCT SHOES</h2>
+                
+            </div>
+       <section class="container-one" id="container-one"></section>
+             <div class="product-row"> 
+                 <div class="product-card">
+           
+      </div>
+    </div>
+</div>
+</div>
+
+  
+
+<div class="product-section2">
+    <div class="product-wrapper">
+        
+    
+<section class="container-two" id="container-two"></section>
+     <div class="product-row"> 
+         <div class="product-card">
+   
+</div>
+</div>
+</div>
+</div>
+<div class="product-section3">
+    <div class="product-wrapper">
+        
+    
+<section class="container-third" id="container-third"></section>
+     <div class="product-row"> 
+         <div class="product-card">
+   
+</div>
+</div>
+</div>
+</div>
+
+<div class="product-section4">
+    <div class="product-wrapper">
+        
+    
+<section class="container-four" id="container-four"></section>
+     <div class="product-row"> 
+         <div class="product-card">
+   
+</div>
+</div>
+</div>
+</div>
+<div id="product-list" class="product-list"></div>
+ <p class="product-name"></p>
+    <button onclick="window.location.href = `pending.html`">View pending order</button>
+
+  
+<div id="auth-overlay" onclick="toggleAuthPopup()" style="display: none;"></div>
+
+<div id="auth-popup" class="auth-popup" style="display: none;">
+  <i id="back-arrow" class="fa fa-arrow-left" onclick="goBack()"></i>
+  <span class="close-btn" ></span>
+<div class="auth-box" onclick="event.stopPropagation()"></div>
+  <h3>Sign in or Create Account </h3>
+
+ <div id="emailInputSection">
+  <input type="email" id="user-email" placeholder="Enter your email" required />
+  <button onclick="handleEmailContinue(event)">Continue</button>
+</div>
+
+<div id="signinForm" style="display: none;">
+  <input type="email" id="signinEmail" placeholder="Email" required >
+  <input type="password" id="signinPassword" placeholder="Password" required>
+  <div id="signinError" style="color: red; font-size: 14px;"></div>
+  <button onclick="handleSignIn()">Sign In</button>
+  <p>Don't have an account? <a href="#" onclick="switchToSignUp()">Sign Up</a></p>
+</div>
+
+<div id="signupForm" style="display: none;">  
+  <input type="email" id="signupEmail" placeholder="Email" required readonly>
+  <input type="password" id="signupPassword" placeholder="Password" required oninput="checkPasswordStrength()">
+  <div style="width: 100%; text-align: left; margin-top: 3px;" >
+  <div id="strengthBarWrapper" style="width: 100%; height: 5px; background: #eee; margin-top: 8px; margin-bottom: 5px; border-radius: 3px;">
+  <div id="strengthBar" style="height: 100%; width: 0%; background: red; transition: width 0.3s; border-radius: 3px;">
+    </div>
+  </div>
+<span id="passwordQualityText" style="font-size: 14px; margin-top: 5px; display: inline-block; color: #444; text-align: left;">Password quality:</span>
+
+  <button onclick="handleSignup()">Create Account</button>
+  <p>Already have an account? <a href="#" onclick="switchToSignIn()">Sign in</a></p>
+</div>
+</div>
+
+<div id="verifyPage" style="display: none;">
+
+  <p>We’ve sent a verification link  to <span id="verifyEmailText"></span></p>
+  
+  <button onclick="submitCode()">Submit</button>
+</div>
+  <!-- OR Line -->
+  <div class="or-line">
+    <span>or continue with other ways</span>
+  </div>
+
+  <!-- Auth Icons -->
+  <div class="auth-icons">
+    <img src="https://img.icons8.com/color/48/google-logo.png" alt="Google" />
+    <img src="https://img.icons8.com/color/48/facebook-new.png" alt="Facebook" />
+    <img src="https://img.icons8.com/ios-filled/50/000000/mac-os.png" alt="Apple" />
+    <img src="https://img.icons8.com/color/48/android-os.png" alt="Android" />
+  </div>
+</div>
+</div>
+  
+ 
+    <script src="shoe.js"></script>
+    </body>
+</html>
+
+

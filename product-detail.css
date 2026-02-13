@@ -1,0 +1,102 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: white !important;
+  }
+  
+  .product-detail-container {
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px;
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+  }
+  
+  .product-detail-container img {
+    width: 400px;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+  }
+  
+  .product-info {
+    flex: 1;
+  }
+  
+  .product-info h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+  }
+  
+  .product-info p {
+    font-size: 18px;
+    color: #555;
+  }
+  
+  .price {
+    font-size: 24px;
+    margin: 20px 0;
+    color: green;
+  }
+  
+  .add-to-cart-btn {
+    background: #28a745;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    font-size: 18px;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  
+  .add-to-cart-btn:hover {
+    background: #218838;
+  }
+  /* modal.css */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 2000;
+    padding-top: 60px;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0,0,0,0.8);
+  }
+ .modal img{
+    display: block;
+    margin: auto;
+    max-width: 90%;
+    max-height: 80%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    }
+  .close {
+    position: absolute;
+    top: 20px;
+    right: 35px;
+    font-size: 30px;
+    font-weight: bold;
+    color: white;
+    cursor: pointer;
+  }
+  
+  .modal-content, .close {
+    transition: all 0.3s ease;
+  }
+  
+.cart-container{
+  position: relative;
+  display: inline-block;
+  font-size: 16px;
+}
+.cart-icon{
+  font-size: 18px;
+  position: relative;
+}

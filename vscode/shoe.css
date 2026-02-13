@@ -1,0 +1,418 @@
+
+body{
+    margin: 0;
+   padding:0px;
+   box-sizing: border-box;
+    background-color:orange ;
+}
+h2{
+  font-size: 16px;
+  text-align: center;
+  font-weight: 500;
+}
+.top-bar {
+  background: white;
+  border-bottom: 1px solid #ccc;
+  width: 100%;               /* full width */
+ 
+}
+
+.top-bar-inner {
+  max-width: 1200px;         /* or match your section-header width */
+  margin: 0 auto;            /* center it */
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between; /* or center/left/right depending on your layout */
+}
+  
+  .logo {
+    font-weight: bold;
+    font-size: 24px;
+    color: orange;
+    margin-right: 20px;
+  }
+  
+  .search-bar {
+    flex: 1;
+    padding: 8px;
+    margin-right: 5px;
+  }
+  
+  .search-button {
+    padding: 8px 16px;
+    background: orange;
+    border: none;
+    color: white;
+    cursor: pointer;
+  }
+  
+  .nav-icons span {
+    margin: 0 10px;
+    cursor: pointer;
+  }
+  
+  .product-section {
+    margin: 30px auto;
+    background-color: white;
+    border-radius: 4px;
+    overflow: hidden;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    width: 100px;
+   width: fit-content;
+  }
+  .product-section2{
+    margin: 30px auto;
+    background-color: black;
+    border-radius: 4px;
+    overflow: hidden;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    width: 100px;
+   width: fit-content;
+  }
+  .product-section3{
+    margin: 30px auto;
+    background-color: black;
+    border-radius: 4px;
+    overflow: hidden;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    width: 100px;
+   width: fit-content;
+  }
+  .product-section4{
+    margin: 30px auto;
+    background-color:black;
+    border-radius: 4px;
+    overflow: hidden;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    width: 100px;
+   width: fit-content;
+  }
+
+  .product-wrapper{
+    width: 100%;
+    max-width: 1150px;
+   
+  
+  }
+  .section-header {
+    background-color: #218739; /* Jumia green */
+    padding: 5px 10px;
+    color: white;
+    border-top-right-radius: 4px;
+    border-top-left-radius:4px ;
+  }
+  
+  .container-one{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .container-two{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .container-third{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .container-four{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  
+  .product-row{
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 10px;
+    justify-content: center;
+   
+  }
+  .product-card {
+    background-color: white;
+    border: 1px solid #ddd;
+    padding: 0px;
+    border-radius: 10px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    transition: transform 0.2s;
+    width: 180px;
+    display: flex;
+    flex-direction: column;
+   align-items: center;
+   cursor: pointer;
+  }
+  
+  .product-card:hover {
+    transform: scale(1.02);
+  }
+  
+  .product-card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius:8px ;
+  }
+  
+  .product-card h2 {
+    font-size: 16px;
+    margin: 10px 0;
+  }
+  
+  .product-card button {
+    padding: 6px 12px;
+    background-color: #008cba;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  
+.product-card button:hover{
+    background-color: #0056b3;
+}
+.product-name{
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: block;
+  max-width: 100%;
+}
+.modal{
+    display:none;
+    position: fixed;
+    z-index: 1;
+    padding-top: 50px;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0, 0,0,0.9);
+}
+.modal-content{
+    margin: auto;
+    display: block;
+    width: 80%;
+    max-width: 700px;
+}
+.close{
+    position: absolute;
+    top: 30px;
+    right: 50px;
+    color: #fff;
+    font-size: 40px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+
+  .nav-right {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    position: relative;
+    right: -25px;
+    justify-content: space-between;
+    padding: 10px 20px;
+    background-color: #fff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  }
+
+  .nav-item {
+    text-decoration: none;
+    color: #333;
+    font-size: 16px;
+    position: relative;
+  }
+
+  .cart-count {
+    background-color: red;
+    color: white;
+    border-radius: 50%;
+    padding: 2px 6px;
+    font-size: 12px;
+    position: absolute;
+    top: -8px;
+    right: -10px
+  }
+  
+.top-banner img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: opacity 0.5s ease-in-out;
+  opacity: 1;
+}
+.banner-container {
+  width: 100%;
+  max-width: 1000px; /* same width as section-header */
+  margin: auto;
+  display: flex;
+ 
+  overflow: hidden;
+  padding: 10px 0;
+}
+
+.banner-img {
+  width: 32%;
+  height: 70px;
+  opacity: 0;
+  transition: opacity 0.5s ease-in-out;
+}
+.price-wrapper {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.old-price {
+  text-decoration: line-through;
+  color: grey;
+  font-size: 14px;
+}
+
+.new-price {
+  color: green;
+  font-weight: bold;
+  font-size: 16px;
+}
+.auth-popup {
+  display: none;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+  padding: 30px 25px;
+  width: 90%;
+  max-width: 400px;
+  z-index: 9999;
+  font-family: 'Segoe UI', sans-serif;
+  text-align: center;
+}
+
+.auth-popup h3 {
+  margin-bottom: 20px;
+  font-size: 22px;
+  color: #333;
+}
+
+.auth-popup input {
+  width: 90%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  font-size: 15px;
+}
+
+.auth-popup button {
+  width: 100%;
+  padding: 12px;
+  background-color: #ff6f00;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.auth-popup button:hover {
+  background-color: #e65c00;
+}
+
+.auth-popup .or-line {
+  margin: 20px 0 10px;
+  font-size: 14px;
+  color: #888;
+  position: relative;
+}
+
+.auth-popup .or-line span::before,
+.auth-popup .or-line span::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  width: 40%;
+  height: 1px;
+  background: #ccc;
+}
+
+.auth-popup .or-line span::before {
+  left: 0;
+}
+
+.auth-popup .or-line span::after {
+  right: 0;
+}
+
+.auth-popup .auth-icons {
+  display: flex;
+  justify-content: space-between;
+ 
+  margin-top: 10px;
+}
+
+.auth-popup .auth-icons img {
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.auth-popup .auth-icons img:hover {
+  transform: scale(1.1);
+}
+
+.auth-popup .close-btn {
+  background: none;
+  color: #777;
+  text-decoration: underline;
+  margin-top: 15px;
+  cursor: pointer;
+  font-size: 14px;
+}
+.code-inputs {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.code-inputs input {
+  width: 50px;
+  height: 50px;
+  font-size: 24px;
+  text-align: center;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+#auth-overlay{
+  position:fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.3);
+  display: none;
+  z-index: 999;
+}
+#back-arrow{
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  font-size: 24px;
+  color: #333;
+   cursor: pointer;
+}

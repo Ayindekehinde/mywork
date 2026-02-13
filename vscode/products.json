@@ -1,0 +1,132 @@
+
+ [
+    {
+      "id": 1,
+      "name": "Nike Air Max",
+     "oldPrice": 20000,
+ "newPrice|": 18000,
+      "image": "https://i.pinimg.com/1200x/6f/5d/5c/6f5d5cafd058356069dcb6104f588ed7.jpg"
+    },
+    {
+      "id": 2,
+      "name": "Adidas Superstar",
+    "oldPrice": 20000,
+ "newPrice": 18000,
+      "image": "https://i.pinimg.com/736x/b4/9b/89/b49b89f1a7578a51aa0b09ee21394191.jpg"
+    },
+    {
+      "id": 3,
+      "name": "Nike",
+     "oldPrice": 20000,
+ "newPrice": 18000,
+      "image":  "https://i.pinimg.com/736x/bc/14/10/bc14106f026ff0c07370fccaabda8e61.jpg"
+    },
+  {
+    "id": 5,
+    "name": "Puma",
+    "oldPrice": 20000,
+ "newPrice": 18000,
+    "image": "https://i.pinimg.com/736x/2f/bc/31/2fbc313c49493c5c8174828dc7b8ab13.jpg"
+},
+{
+    "id": 6,
+    "name": "Converse Nike",
+    "oldPrice": 20000,
+ "newPrice": 18000,
+    "image": "https://i.pinimg.com/236x/35/4a/30/354a3039e07cd05e49f7f6bdee948241.jpg" 
+},
+{
+  "id": 6,
+  "name": "",
+ "oldPrice": 20000,
+ "newPrice": 18000,
+  "image": "https://i.pinimg.com/236x/35/4a/30/354a3039e07cd05e49f7f6bdee948241.jpg" 
+},
+
+  {
+    "id": 1,
+    "name": "Short sleeve shirt",
+   "oldPrice": 20000,
+ "newPrice": 18000,
+    "image": "https://i.pinimg.com/736x/55/48/13/5548131df54efe4564596945739fe5f3.jpg" 
+  },
+  {
+    "id": 2,
+    "name": "short sleeve shirt|| red and white ",
+   "oldPrice": 20000,
+ "newPrice": 18000,
+    "image": "https://i.pinimg.com/736x/9b/60/e2/9b60e28ae765f097871c22bcc14cb6c5.jpg" 
+  },
+  {
+    "id": 3,
+    "name": "Short sleeve shirt ||complete white ",
+   "oldPrice": 20000,
+ "newPrice": 18000,
+    "image": "https://i.pinimg.com/736x/7d/46/18/7d461808f381dca36dc271ca2494c9cd.jpg" 
+},
+  {
+    "id": 4,
+    "name": "Gucci #fashion",
+   "oldPrice": 20000,
+ "newPrice": 18000,
+    "image": "https://i.pinimg.com/736x/33/46/82/33468235098c337e2136c090fa43595e.jpg" 
+},
+  {
+    "id": 5,
+    "name": "complete Gucci",
+    "oldPrice": 20000,
+ "newPrice": 18000,
+    "image": "https://i.pinimg.com/736x/b8/9c/d1/b89cd19e54fa58abaf115de583546481.jpg" 
+},
+  {
+    "id": 6,
+    "name": "Burberry",
+   "oldPrice": 20000,
+ "newPrice": 18000,
+    "image": "https://i.pinimg.com/736x/6f/a2/8f/6fa28fcb21ef406966ca82b67529a2bc.jpg" 
+},
+
+    {
+      "id": 1,
+      "name": "1.99 Inch HD Full Touch Screen Smart Bluetooth Call Smart Watch",
+      "oldPrice": 20000,
+ "newPrice": 18000,
+      "image": "https://ng.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/18/0005883/1.jpg?2852"
+    },
+    {
+      "id": 2,
+      "name": "Philips Essence 10 6.56 HD Punch Hole 64GB ROM / Up To 6G ( 3+3 GB) Extended RAM Android 13 - Timber Black",
+    "oldPrice": 20000,
+ "newPrice": 18000,
+      "image": "https://ng.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/44/9291804/1.jpg?7267"
+    },
+    {
+      "id": 3,
+      "name": "Bone Conduction Ear Clip-on Headphone Noise Reduction Low Power Earplugs",
+    "oldPrice": 20000,
+ "newPrice": 18000,
+      "image":  "https://ng.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/98/6396462/1.jpg?1584"
+    },
+  {
+    "id": 5,
+    "name": "Ace Elec 20000 MAh Ultra Slim Portable Power Bank",
+   "oldPrice": 20000,
+ "newPrice": 18000,
+    "image": "https://ng.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/02/3088932/1.jpg?3620"
+},
+{
+    "id": 6,
+    "name": "Binatone Dry Iron (Di1255) + 2 Years Warranty",
+   "oldPrice": 20000,
+ "newPrice": 18000,
+    "image": "https://ng.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/54/8889201/2.jpg?6502" 
+},
+{
+  "id": 6,
+  "name": "",
+ "oldPrice": 20000,
+ "newPrice": 18000,
+  "image": "https://i.pinimg.com/236x/35/4a/30/354a3039e07cd05e49f7f6bdee948241.jpg" 
+}
+
+ ]

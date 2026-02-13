@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Product Detail</title>
+ 
+  <link rel="stylesheet" href="product-detail.css">
+   <link rel="stylesheet" href="shoe.css">
+</head>
+<body>
+    <header class="top-bar">
+       <div class="top-bar-inner"> 
+        <div class="logo">KENEWIZZY</div>
+        <input type="text" placeholder="Search products, brands and categories" class="search-bar"/>
+        <button class="search-button">Search</button>
+      <nav class="navbar">
+  <div class="nav-left">
+  </div>  <div class="nav-right">
+    <a href="#" class="nav-item">Help</a>
+    <a href="#" class="nav-item" onclick="showAuthPopup()">Account</a>
+    <a href="cart.html" id="cart-icon" class="nav-item cart-container">
+      Cart 🛒 <span id="cart-count" class="cart-count" style="display: none;">0</span>
+    </a>
+  </div>
+</nav>
+       </div>
+      </header>
+
+  <div class="product-detail-container">
+    <img id="productImage" src="" alt="Product Image">
+    <div class="product-info">
+      <h1 id="productName">Product Name</h1>
+      <p id="productDescription">This is a detailed description of the product.</p>
+      <div class="price" id="productPrice">$0.00</div>
+      <button class="add-to-cart-btn"  id="add-to-cart-btn">Add to Cart</button>
+    </div>
+  </div>
+
+  <div id="img-modal" class="modal">
+    <span class="close">&times;</span>
+    <img class="productImg" id="modal-img" src="">
+  </div>
+  <div id="auth-popup" class="auth-popup">
+  <h3>Sign in or Create Account</h3> 
+  <input type="email" id="user-email" placeholder="Enter your email" required />
+  <button onclick="handleEmailContinue()">Continue</button>
+
+ <div class="or-line"><span>or continue with other ways</span></div>
+
+  <div class="auth-icons">
+    <img src="https://img.icons8.com/color/48/google-logo.png" alt="Google" />
+    <img src="https://img.icons8.com/color/48/facebook-new.png" alt="Facebook" />
+    <img src="https://img.icons8.com/ios-filled/50/000000/mac-os.png" alt="Apple" />
+    <img src="https://img.icons8.com/color/48/android-os.png" alt="Android" />
+  </div>
+
+  <button class="close-btn" onclick="closePopup()">Cancel</button>
+</div>
+
+  <script src="product-detail.js"></script>
+</body>
+</html>
